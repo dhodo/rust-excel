@@ -1,0 +1,23 @@
+{
+  "workbook_name": "Reporte de prueba",
+  "sheets": [
+    {
+      "name": "Ventas",
+      "rows": [
+        ["Producto", "Cantidad", "Precio", "Activo"],
+        ["Teclado", 10, 29.99, true],
+        ["Ratón", 25, 15.5, true],
+        ["Monitor", 5, 199.95, false],
+        ["Notas", null, {"comentario": "fila con JSON"}, [1, 2, 3]]
+      ]
+    },
+    {
+      "name": "Resumen",
+      "rows": [
+        ["Campo", "Valor"],
+        ["Generado por", "Rust cdylib"],
+        ["Compatible con", "LibreOffice"]
+      ]
+    }
+  ]
+}
